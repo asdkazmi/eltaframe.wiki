@@ -41,6 +41,6 @@ After download these files, we need to start template.
 </html>
 ````
 
-In above exampel we have one *meta* tag which necessary for mobile view responsive design. Here is another *script* file which is JQuery library and necessary to add before ELTA *script* source.
+In above exampel we have one *meta* tag which necessary for mobile view responsive design. Here is another *script* file which is JQuery library and necessary to add before ELTA *script* source to run ELTA JavaScript file because of based on JQuery.
 
 After finishing this, next we are going to use ELTA.
