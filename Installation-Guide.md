@@ -1,7 +1,7 @@
 
 To start work with ELTA, first we need to install ELTA in our webpage.
 
-Download ELTA sources from github repositary [ELTA GitHub Repositary](https://github.com/asdkazmi/eltaframe/tree/master/eltaframe) 
+Download ELTA sources from github repositary <a href="https://github.com/asdkazmi/eltaframe/tree/master/eltaframe" target="_blank">ELTA GitHub Repositary</a>
 
 ELTA include following sources.
 
